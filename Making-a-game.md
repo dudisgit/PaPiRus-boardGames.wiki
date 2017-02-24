@@ -20,21 +20,21 @@ In the classes __init__ function, it will be called with 2 parameters. The first
 
 To use any of these commands simply type whatever your paramiter name was for it in the __init__ function followed by a dot with the name of the function and its paramiters. The screen size is 200x96
 
-button(index) - This returns true if button <index> is down on the screen
+button(index) - This returns true if button {index} is down on the screen
 
 update() - Updates the screen with the changes you made when drawing
 
 updateFull() - Updates the screen fully so you have no smudges appearing when running on the PI, call this a few times as possible since it takes a few seconds to update. Only call it when big changes happen or you want to clean the screen
 
-rectangle(start_x, start_y, end_x, end_y, fill) - Draw a rectangle at the point [<start_x>, <start_y>] to the point [<end_x>, <end_y>], set fill to true or false depending if you want to make the rectangle filled or not
+rectangle(start_x, start_y, end_x, end_y, fill) - Draw a rectangle at the point [{start_x}, {start_y}] to the point [{end_x}, {end_y}], set fill to true or false depending if you want to make the rectangle filled or not
 
-circle(centre_x, centre_y, radius, fill) - Draw a circle with the centre point [<centre_x>, <centre_y>] and a radius of <radius>, set fill to true or false depending on if you want to make the circle filled or not
+circle(centre_x, centre_y, radius, fill) - Draw a circle with the centre point [{centre_x}, {centre_y}] and a radius of {radius}, set fill to true or false depending on if you want to make the circle filled or not
 
-line(start_x, start_y, end_x, end_y) - Draw a line from the point [<start_x>, <start_y>] to the point [<end_x>, <end_y>]
+line(start_x, start_y, end_x, end_y) - Draw a line from the point [{start_x}, {start_y}] to the point [{end_x}, {end_y}]
 
-text(pos_x, pos_y, text) - Draw some text at the point [<pos_x>, <pos_y>] with the text of <text>
+text(pos_x, pos_y, text) - Draw some text at the point [{pos_x}, {pos_y}] with the text of <text>
 
-image(pos_x, pos_y, path) - Draw an image at the point [<pos_x>, <pos_y>] and the image path is <path>, This will open any image PIL likes to open, it will also convert it to black and white if there is any colour in it.
+image(pos_x, pos_y, path) - Draw an image at the point [{pos_x>, <pos_y}] and the image path is {path}, This will open any image PIL likes to open, it will also convert it to black and white if there is any colour in it.
 
 # Deal with events using the screen module
 
