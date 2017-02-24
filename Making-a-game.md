@@ -3,7 +3,7 @@ This area is a detail explanation on how to make and add games to the screen
 ## Files
 When making a game you need to have two files, the python script to run the game in the "games" folder, and an icon for the game in the "gameIcons" folder. If you do not put a game icon the script will crash! The name and the python script have to be EXACTLY the same (apart from the extention)
 
-A gameIcon has to be a PNG file with the size of 200x44 and will be the image displayed on the mainscreen before opening your game
+A gameIcon has to be a PNG file with the size of 200x42 and will be the image displayed on the mainscreen before opening your game
 
 If you are using additional media for your game, you will need to put it in a folder for your game and leave your python script outside of it so you can access media inside the folder. The main screen will only look in the "games" folder for python scripts and nothing else!
 
